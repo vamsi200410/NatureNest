@@ -1,0 +1,14 @@
+{
+    "name": "vaaradhi-farms",
+    "version": "1.0.0",
+    "description": "Root package for running Vaaradhi Farms fullstack",
+    "scripts": {
+        "frontend": "cd frontend && npm run dev",
+        "backend": "cd backend && npm run dev",
+        "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+        "install:all": "cd frontend && npm install && cd ../backend && npm install"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
